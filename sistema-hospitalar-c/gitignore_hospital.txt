@@ -1,0 +1,8 @@
+# Executáveis e arquivos compilados
+*.exe
+*.o
+*.out
+
+# Bancos de dados gerados pelo sistema (podem conter dados pessoais)
+*.dat
+*.bak
